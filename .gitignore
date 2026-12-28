@@ -1,0 +1,25 @@
+# Project-specific private/local docs (do not commit)
+Mini Clinical Data Platform PRD.md
+DESIGN.md
+
+# Data, outputs, keys, and secrets
+data/
+out/
+output/
+*.csv
+*.duckdb
+*.duckdb.wal
+*.key
+.env
+.env.*
+
+# Python & tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.DS_Store
