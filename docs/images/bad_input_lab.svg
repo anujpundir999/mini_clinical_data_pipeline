@@ -1,0 +1,127 @@
+<svg class="rich-terminal" viewBox="0 0 994 464.79999999999995" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-3641739771-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-3641739771-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-3641739771-r1 { fill: #58d1eb }
+.terminal-3641739771-r2 { fill: #58d1eb;font-weight: bold }
+.terminal-3641739771-r3 { fill: #d9d9d9 }
+.terminal-3641739771-r4 { fill: #d9d9d9;font-style: italic; }
+.terminal-3641739771-r5 { fill: #878787 }
+.terminal-3641739771-r6 { fill: #98e024;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-3641739771-clip-terminal">
+      <rect x="0" y="0" width="975.0" height="413.79999999999995" />
+    </clipPath>
+    <clipPath id="terminal-3641739771-line-0">
+    <rect x="0" y="1.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-1">
+    <rect x="0" y="25.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-2">
+    <rect x="0" y="50.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-3">
+    <rect x="0" y="74.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-4">
+    <rect x="0" y="99.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-5">
+    <rect x="0" y="123.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-6">
+    <rect x="0" y="147.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-7">
+    <rect x="0" y="172.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-8">
+    <rect x="0" y="196.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-9">
+    <rect x="0" y="221.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-10">
+    <rect x="0" y="245.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-11">
+    <rect x="0" y="269.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-12">
+    <rect x="0" y="294.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-13">
+    <rect x="0" y="318.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-14">
+    <rect x="0" y="343.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3641739771-line-15">
+    <rect x="0" y="367.5" width="976" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0c0c0c" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="992" height="462.8" rx="8"/><text class="terminal-3641739771-title" fill="#d9d9d9" text-anchor="middle" x="496" y="27">Mini&#160;Clinical&#160;Data&#160;Platform&#160;—&#160;Bad-Input&#160;Attack&#160;Lab</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-3641739771-clip-terminal)">
+    
+    <g class="terminal-3641739771-matrix">
+    <text class="terminal-3641739771-r1" x="0" y="20" textLength="219.6" clip-path="url(#terminal-3641739771-line-0)">─────────────────&#160;</text><text class="terminal-3641739771-r2" x="219.6" y="20" textLength="12.2" clip-path="url(#terminal-3641739771-line-0)">3</text><text class="terminal-3641739771-r2" x="231.8" y="20" textLength="292.8" clip-path="url(#terminal-3641739771-line-0)">&#160;·&#160;Bad-Input&#160;Attack&#160;Lab&#160;</text><text class="terminal-3641739771-r2" x="524.6" y="20" textLength="12.2" clip-path="url(#terminal-3641739771-line-0)">(</text><text class="terminal-3641739771-r2" x="536.8" y="20" textLength="207.4" clip-path="url(#terminal-3641739771-line-0)">synthetic&#160;sandbox</text><text class="terminal-3641739771-r2" x="744.2" y="20" textLength="12.2" clip-path="url(#terminal-3641739771-line-0)">)</text><text class="terminal-3641739771-r1" x="756.4" y="20" textLength="219.6" clip-path="url(#terminal-3641739771-line-0)">&#160;─────────────────</text><text class="terminal-3641739771-r3" x="976" y="20" textLength="12.2" clip-path="url(#terminal-3641739771-line-0)">
+</text><text class="terminal-3641739771-r4" x="0" y="44.4" textLength="976" clip-path="url(#terminal-3641739771-line-1)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;7&#160;Adversarial&#160;Inputs&#160;&amp;&#160;Verified&#160;Pipeline&#160;Defenses&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="44.4" textLength="12.2" clip-path="url(#terminal-3641739771-line-1)">
+</text><text class="terminal-3641739771-r3" x="976" y="68.8" textLength="12.2" clip-path="url(#terminal-3641739771-line-2)">
+</text><text class="terminal-3641739771-r2" x="24.4" y="93.2" textLength="12.2" clip-path="url(#terminal-3641739771-line-3)">#</text><text class="terminal-3641739771-r2" x="73.2" y="93.2" textLength="341.6" clip-path="url(#terminal-3641739771-line-3)">Bad&#160;Input&#160;/&#160;Attack&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r2" x="451.4" y="93.2" textLength="122" clip-path="url(#terminal-3641739771-line-3)">Outcome&#160;&#160;&#160;</text><text class="terminal-3641739771-r2" x="610" y="93.2" textLength="341.6" clip-path="url(#terminal-3641739771-line-3)">Evidence&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="93.2" textLength="12.2" clip-path="url(#terminal-3641739771-line-3)">
+</text><text class="terminal-3641739771-r3" x="0" y="117.6" textLength="976" clip-path="url(#terminal-3641739771-line-4)">&#160;━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&#160;</text><text class="terminal-3641739771-r3" x="976" y="117.6" textLength="12.2" clip-path="url(#terminal-3641739771-line-4)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="142" textLength="12.2" clip-path="url(#terminal-3641739771-line-5)">1</text><text class="terminal-3641739771-r3" x="73.2" y="142" textLength="341.6" clip-path="url(#terminal-3641739771-line-5)">HbA1c&#160;39&#160;mmol/mol&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r6" x="451.4" y="142" textLength="122" clip-path="url(#terminal-3641739771-line-5)">NORMALIZED</text><text class="terminal-3641739771-r3" x="610" y="142" textLength="341.6" clip-path="url(#terminal-3641739771-line-5)">Converted&#160;to&#160;5.72&#160;%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="142" textLength="12.2" clip-path="url(#terminal-3641739771-line-5)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="166.4" textLength="12.2" clip-path="url(#terminal-3641739771-line-6)">2</text><text class="terminal-3641739771-r3" x="73.2" y="166.4" textLength="341.6" clip-path="url(#terminal-3641739771-line-6)">HbA1c&#160;in&#160;unknown&#160;unit&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r6" x="451.4" y="166.4" textLength="122" clip-path="url(#terminal-3641739771-line-6)">REJECTED&#160;&#160;</text><text class="terminal-3641739771-r3" x="610" y="166.4" textLength="341.6" clip-path="url(#terminal-3641739771-line-6)">Logged:&#160;unknown_hba1c_unit&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="166.4" textLength="12.2" clip-path="url(#terminal-3641739771-line-6)">
+</text><text class="terminal-3641739771-r3" x="73.2" y="190.8" textLength="341.6" clip-path="url(#terminal-3641739771-line-7)">(mg/dL)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="190.8" textLength="12.2" clip-path="url(#terminal-3641739771-line-7)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="215.2" textLength="12.2" clip-path="url(#terminal-3641739771-line-8)">3</text><text class="terminal-3641739771-r3" x="73.2" y="215.2" textLength="341.6" clip-path="url(#terminal-3641739771-line-8)">Impossible&#160;date&#160;(2023-02-30)</text><text class="terminal-3641739771-r6" x="451.4" y="215.2" textLength="122" clip-path="url(#terminal-3641739771-line-8)">REJECTED&#160;&#160;</text><text class="terminal-3641739771-r3" x="610" y="215.2" textLength="341.6" clip-path="url(#terminal-3641739771-line-8)">Logged:&#160;invalid_start_date&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="215.2" textLength="12.2" clip-path="url(#terminal-3641739771-line-8)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="239.6" textLength="12.2" clip-path="url(#terminal-3641739771-line-9)">4</text><text class="terminal-3641739771-r3" x="73.2" y="239.6" textLength="341.6" clip-path="url(#terminal-3641739771-line-9)">Event&#160;before&#160;patient&#160;birth&#160;&#160;</text><text class="terminal-3641739771-r6" x="451.4" y="239.6" textLength="122" clip-path="url(#terminal-3641739771-line-9)">REJECTED&#160;&#160;</text><text class="terminal-3641739771-r3" x="610" y="239.6" textLength="341.6" clip-path="url(#terminal-3641739771-line-9)">Logged:&#160;event_before_birth&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="239.6" textLength="12.2" clip-path="url(#terminal-3641739771-line-9)">
+</text><text class="terminal-3641739771-r3" x="73.2" y="264" textLength="341.6" clip-path="url(#terminal-3641739771-line-10)">(1985&#160;&lt;&#160;1990)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="264" textLength="12.2" clip-path="url(#terminal-3641739771-line-10)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="288.4" textLength="12.2" clip-path="url(#terminal-3641739771-line-11)">5</text><text class="terminal-3641739771-r3" x="73.2" y="288.4" textLength="341.6" clip-path="url(#terminal-3641739771-line-11)">Record&#160;for&#160;unknown&#160;patient&#160;&#160;</text><text class="terminal-3641739771-r6" x="451.4" y="288.4" textLength="122" clip-path="url(#terminal-3641739771-line-11)">REJECTED&#160;&#160;</text><text class="terminal-3641739771-r3" x="610" y="288.4" textLength="341.6" clip-path="url(#terminal-3641739771-line-11)">Logged&#160;without&#160;raw&#160;ID&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="288.4" textLength="12.2" clip-path="url(#terminal-3641739771-line-11)">
+</text><text class="terminal-3641739771-r3" x="73.2" y="312.8" textLength="341.6" clip-path="url(#terminal-3641739771-line-12)">ID&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="312.8" textLength="12.2" clip-path="url(#terminal-3641739771-line-12)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="337.2" textLength="12.2" clip-path="url(#terminal-3641739771-line-13)">6</text><text class="terminal-3641739771-r3" x="73.2" y="337.2" textLength="341.6" clip-path="url(#terminal-3641739771-line-13)">Single-patient&#160;cohort&#160;query&#160;</text><text class="terminal-3641739771-r6" x="451.4" y="337.2" textLength="122" clip-path="url(#terminal-3641739771-line-13)">SUPPRESSED</text><text class="terminal-3641739771-r3" x="610" y="337.2" textLength="341.6" clip-path="url(#terminal-3641739771-line-13)">HTTP&#160;200&#160;·&#160;count=None&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="337.2" textLength="12.2" clip-path="url(#terminal-3641739771-line-13)">
+</text><text class="terminal-3641739771-r5" x="24.4" y="361.6" textLength="12.2" clip-path="url(#terminal-3641739771-line-14)">7</text><text class="terminal-3641739771-r3" x="73.2" y="361.6" textLength="341.6" clip-path="url(#terminal-3641739771-line-14)">Unknown&#160;filter&#160;/&#160;SQL&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r6" x="451.4" y="361.6" textLength="122" clip-path="url(#terminal-3641739771-line-14)">BLOCKED&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="610" y="361.6" textLength="341.6" clip-path="url(#terminal-3641739771-line-14)">HTTP&#160;422&#160;·&#160;Pydantic&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="361.6" textLength="12.2" clip-path="url(#terminal-3641739771-line-14)">
+</text><text class="terminal-3641739771-r3" x="73.2" y="386" textLength="341.6" clip-path="url(#terminal-3641739771-line-15)">injection&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="610" y="386" textLength="341.6" clip-path="url(#terminal-3641739771-line-15)">extra=forbid&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3641739771-r3" x="976" y="386" textLength="12.2" clip-path="url(#terminal-3641739771-line-15)">
+</text><text class="terminal-3641739771-r3" x="976" y="410.4" textLength="12.2" clip-path="url(#terminal-3641739771-line-16)">
+</text>
+    </g>
+    </g>
+</svg>

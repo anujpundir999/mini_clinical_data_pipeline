@@ -4,6 +4,16 @@ A single-command pipeline that ingests the four Coherent Data Set CSV files into
 
 > **Data attribution:** Built for the [Coherent Data Set](https://synthea.mitre.org/downloads) (MITRE, CC BY 4.0). No raw data, keys, or generated databases are included in this repository.
 
+## Terminal Console Preview
+
+Captured directly from `python console.py --tour` (aggregate counts and 100% synthetic test records only):
+
+![Query Builder and Pipeline Accounting](docs/images/query_and_accounting.svg)
+
+![Bad-Input Attack Lab](docs/images/bad_input_lab.svg)
+
+![Privacy Inspector and Date Shift Proof](docs/images/privacy_and_dateshift.svg)
+
 ## Setup
 
 Requires Python 3.11+ (tested on Python 3.13).
