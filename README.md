@@ -78,6 +78,19 @@ Any count strictly below `10` (including `0`) returns the exact same refusal mes
 
 Unknown filter fields, SQL injection strings, invalid operators, and lab thresholds with more than one decimal place are rejected with HTTP `422`.
 
+## Interactive Terminal Console (Demo & Live Exploration)
+
+Launch the Rich terminal console (routes queries through FastAPI in-process by default; pass `--api-url` to connect to a live `uvicorn` server):
+
+```bash
+python console.py
+
+# Hands-free guided tour through all 5 workflows (great for demo recording)
+python console.py --tour --auto-delay 2
+```
+
+Includes: Research Query Builder (reference or custom cohort), Pipeline Report & Accounting Viewer, Bad-Input Attack Lab (all 7 adversarial cases), Privacy & Leak Check Inspector (synthetic raw→token diff + planted-leak proof), and Before/After Date Shift Proof.
+
 ## Demo, Cross-Check, and Tests
 
 ```bash
@@ -95,6 +108,7 @@ pytest -v
 
 ```
 run.py                  One-command pipeline CLI
+console.py              Interactive Rich terminal console + guided demo tour
 demo.py                 Research question + bad-input demo
 src/
   schema.py             Required columns, unit rules, and suppression constants
